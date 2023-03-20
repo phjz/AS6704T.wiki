@@ -20,7 +20,7 @@ GPIO stucture of the IT8625E which seems to work:
 <th>46</th><td>SATA2 Green LED</td></tr><tr>
 <th>51</th><td>SATA3 Green LED</td></tr><tr>
 <th>63</th><td>SATA4 Green LED</td></tr><tr>
-<th>50</th><td>SATA bays Power - Dangerous!<br/></td></tr><tr>
+<th>50</th><td>SATA 3rd,4th bays Power - Dangerous!<br/></td></tr><tr>
 </table>
 <!--EndFragment-->
 </body>
